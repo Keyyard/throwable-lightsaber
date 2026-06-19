@@ -1,0 +1,59 @@
+{
+  "format_version": 2,
+  "metadata": {
+    "product_type": "addon"
+  },
+  "header": {
+    "description": "Generated from npx create-mc-bedrock",
+    "name": "throwable-lightsaber BP",
+    "uuid": "e62fe14d-6002-4f0c-95c2-da763e6b4f97",
+    "min_engine_version": [
+      1,
+      21,
+      80
+    ],
+    "version": [
+      1,
+      0,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "0053f9d7-12e1-4131-898a-7d4a1a0763ab",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "description": "Generated from npx create-mc-bedrock"
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "41a4cc39-4da0-49c8-9396-b91e0ac1e068",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "description": "Generated from npx create-mc-bedrock"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.19.0"
+    },
+    {
+      "uuid": "ef64a1a2-7775-400b-b72d-a160d6020c46",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

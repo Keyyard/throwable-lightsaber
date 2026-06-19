@@ -1,0 +1,43 @@
+{
+  "format_version": 2,
+  "metadata": {
+    "product_type": "addon"
+  },
+  "header": {
+    "description": "Generated from npx create-mc-bedrock",
+    "name": "throwable-lightsaber RP",
+    "uuid": "ef64a1a2-7775-400b-b72d-a160d6020c46",
+    "min_engine_version": [
+      1,
+      21,
+      80
+    ],
+    "version": [
+      1,
+      0,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "eb08a58d-12a9-4897-9260-5a20f67cb40a",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "description": "Generated from npx create-mc-bedrock"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "e62fe14d-6002-4f0c-95c2-da763e6b4f97",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
